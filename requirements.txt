@@ -1,0 +1,14 @@
+# PDF export + Arabic shaping
+reportlab>=4.0.0
+arabic-reshaper>=3.0.0
+python-bidi>=0.4.2
+
+# Radar chart export
+matplotlib>=3.7.0
+
+# Modern GUI
+customtkinter>=5.2.0
+
+# Web GUI
+nicegui>=1.4.0
+plotly>=5.18.0
